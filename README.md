@@ -27,5 +27,5 @@ This project implements standard **8N1** asynchronous serial communication (1 St
 The self-checking testbench (`tb_UART_top.v`) transmitted three distinct bit patterns (`8'hA5`, `8'h3C`, and `8'hFF`) through the loopback interface and verified exact byte recovery (`rx_data == tx_data`) upon every `rx_done` pulse.
 
 ### Simulation Waveform
-![UART Loopback Waveform](<img width="1350" height="305" alt="Waveform" src="https://github.com/user-attachments/assets/3d09fe7d-3db6-4545-a092-d47fc347d61f" />
+!(<img width="1350" height="305" alt="Screenshot 2026-12-15 235626" src="https://github.com/user-attachments/assets/575618b8-688e-42d0-b4e1-d18498176624" />
 )
