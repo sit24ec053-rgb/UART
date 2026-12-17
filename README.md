@@ -29,3 +29,13 @@ The self-checking testbench (`tb_UART_top.v`) transmitted three distinct bit pat
 ### Simulation Waveform
 !(<img width="1350" height="305" alt="Screenshot 2026-12-15 235626" src="https://github.com/user-attachments/assets/575618b8-688e-42d0-b4e1-d18498176624" />
 )
+## Logic Synthesis & Gate-Level Netlist
+The RTL design was synthesized into a gate-level netlist (`uart_gate_netlist.v`) using **Yosys**, mapping behavioral FSMs and counters into synchronous-reset D-Flip-Flops (`$_SDFF_PP0_`) and standard logic gates (`AND`, `OR`, `XOR`, `NAND`, `NOR`).
+
+### RTL Hierarchical Schematic
+!<img width="991" height="576" alt="rtl_schematic png" src="https://github.com/user-attachments/assets/37e04a7f-1d21-40ad-acbe-fd15f367642f" />
+
+
+### Synthesized Gate-Level Netlist Diagram
+!<img width="1240" height="954" alt="uart_tx_gates png" src="https://github.com/user-attachments/assets/2d4bdb0b-8262-49f3-9771-48037b7c50df" />
+
